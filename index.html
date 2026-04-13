@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ticket 5</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="card">
+
+    <div class="card-header">
+      <span class="badge"></span>
+      <h1>Subscription Access Control</h1>
+      <p class="subtitle">Verify user access based on payment status and plan.</p>
+    </div>
+
+    <div class="card-body">
+
+      <div class="field">
+        <label class="field-label">Payment Status</label>
+        <label class="toggle">
+          <input type="checkbox" id="isPaid">
+          <span class="toggle-track">
+            <span class="toggle-thumb"></span>
+          </span>
+          <span class="toggle-text" id="paidLabel">Not Paid</span>
+        </label>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="plan">Subscription Plan</label>
+        <div class="plan-options">
+          <label class="plan-card" id="labelBasic">
+            <input type="radio" name="plan" id="planBasic" value="basic" checked>
+            <span class="plan-name">Basic</span>
+            <span class="plan-desc">Limited access</span>
+          </label>
+          <label class="plan-card" id="labelPremium">
+            <input type="radio" name="plan" id="planPremium" value="premium">
+            <span class="plan-name">Premium</span>
+            <span class="plan-desc">Full access</span>
+          </label>
+        </div>
+      </div>
+
+      <button onclick="checkAccess()">Check Access</button>
+
+    </div>
+
+    <div id="resultado" class="result hidden"></div>
+
+  </div>
+
+  <script src="js/logic.js"></script>
+</body>
+</html>
